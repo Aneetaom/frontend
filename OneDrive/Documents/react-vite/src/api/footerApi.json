@@ -1,0 +1,52 @@
+ [
+
+    {
+        "icon": "MdPlace",
+        "title": "Find Us",
+        "details": "Pune, Maharashtra"
+
+    },
+
+    {
+        "icon": "IoCallSharp",
+        "title": "Call Us",
+        "details": "9876543211"
+
+    },
+    {
+        "icon": "TbMailPlus",
+        "title": "Mail Us",
+        "details": "contact@kodyfier.com"
+    },
+
+    {
+        "icon": "MdPlace",
+        "title": "Find Us",
+        "details": "Pune, Maharashtra"
+      },
+      {
+        "icon": "MdEmail",
+        "title": "Email Us",
+        "details": "support@worldatlas.com"
+      },
+      {
+        "icon": "MdPhone",
+        "title": "Call Us",
+        "details": "+91 98765 43210"
+      },
+      {
+        "icon": "MdAccessTime",
+        "title": "Working Hours",
+        "details": "Mon - Sat: 9 AM - 6 PM"
+      },
+      {
+        "icon": "FaFacebook",
+        "title": "Facebook",
+        "details": "/worldatlasFB"
+      },
+      {
+        "icon": "FaInstagram",
+        "title": "Instagram",
+        "details": "@worldatlas.insta"
+      }
+]
